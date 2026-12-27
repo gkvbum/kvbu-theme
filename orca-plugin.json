@@ -1,0 +1,47 @@
+{
+  "manifestVersion": 2,
+  "id": "kvbu-theme",
+  "name": "kvbu-theme",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "A deep navy theme for Orca. Chat and code share one background, with slate message bubbles, teal accents and a matching 16-color terminal palette.",
+  "author": {
+    "name": "gkvbum",
+    "url": "https://github.com/gkvbum"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/gkvbum/kvbu-theme",
+  "homepage": "https://github.com/gkvbum/kvbu-theme#readme",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "kvbu-theme with a teal K over layered navy mountain ridges."
+  },
+  "screenshots": [
+    {
+      "path": "assets/preview.png",
+      "alt": "Chat and code over deep navy, slate message bubbles, and a terminal with sixteen color swatches.",
+      "caption": "Illustrated preview of chat, syntax highlighting and terminal colors."
+    }
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "kvbu-theme",
+        "title": "kvbu-theme",
+        "path": "themes/kvbu-theme.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "kvbu-theme",
+        "title": "kvbu-theme",
+        "path": "terminal/kvbu-theme.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
